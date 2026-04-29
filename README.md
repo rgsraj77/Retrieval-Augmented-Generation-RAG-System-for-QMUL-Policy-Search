@@ -1,0 +1,2 @@
+# Retrieval-Augmented-Generation-RAG-System-for-QMUL-Policy-Search
+Developed a Retrieval-Augmented Generation (RAG) system for semantic search across university policy documents using document chunking, embeddings, vector search, and LLM-based grounded response generation. Optimized retrieval relevance through experimentation with chunking and similarity search strategies. IR models used: BM25, VSM and RRF
