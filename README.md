@@ -46,4 +46,6 @@ tuning for short policy chunks, and claim-level faithfulness judging.
 ## Context
 
 MSc Information Retrieval coursework, Queen Mary University of London (2026).
-[If this was group work: "Group project — my contributions: X, Y, Z. Teammates: A, B."]
+Group coursework — my contributions: implemented all three retrieval models
+(BM25, TF-IDF vector space model, and Reciprocal Rank Fusion) with query
+expansion, and built the LLM integration — prompt construction and grounded answer generation with citations (GPT-4o-mini). 
